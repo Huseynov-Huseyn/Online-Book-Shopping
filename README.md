@@ -20,7 +20,9 @@ A full-stack book management and e-commerce application with a Java backend and 
 | Layer      | Technology                          |
 |------------|-------------------------------------|
 | Frontend   | HTML5, CSS3, JavaScript (Vanilla)   |
-| Backend    | Java                                |
+| Backend    | Java 21, Spring Boot 3, Spring Security (JWT), Spring Data JPA |
+| Database   | H2                                  |
+| Build      | Gradle                              |
 | License    | MIT                                 |
 
 ---
@@ -43,7 +45,7 @@ Online-Book-Shopping/
 
 ### Prerequisites
 
-- Java 11 or higher
+- JDK 21
 - A modern web browser
 - (Optional) A local server for the frontend (e.g. Live Server, Apache Tomcat)
 
@@ -60,10 +62,10 @@ cd Online-Book-Shopping
 
 ```bash
 cd Backend
-# Compile and run the Java backend
-javac Main.java
-java Main
+sh gradlew bootRun       # Windows: gradlew.bat bootRun
 ```
+
+The API runs on `http://localhost:8080`, with Swagger UI at `/swagger-ui.html`.
 
 > Make sure the backend server is running before opening the frontend.
 
